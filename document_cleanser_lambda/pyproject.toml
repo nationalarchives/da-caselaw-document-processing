@@ -18,7 +18,7 @@ python-dotenv = "1.2.4"
 
 [tool.poetry.group.dev.dependencies]
 pytest = "9.2.0"
-moto = {extras = ["s3"], version = "5.2.5"}
+moto = {extras = ["s3"], version = "5.2.6"}
 
 [build-system]
 requires = ["poetry-core"]
