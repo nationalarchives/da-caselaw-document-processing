@@ -8,7 +8,7 @@ packages = [{include = "document_cleanser_lambda", from = "."}]
 
 [tool.poetry.dependencies]
 python = "3.14.6"
-lxml = "6.2.0"
+lxml = "6.2.1"
 rollbar = "1.5.0"
 boto3 = "1.44.14"
 pdf2image = "1.17.1"
