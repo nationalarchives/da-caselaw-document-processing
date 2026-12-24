@@ -2,18 +2,18 @@
 
 [[package]]
 name = "boto3"
-version = "1.45.2"
+version = "1.45.3"
 description = "The AWS SDK for Python (Boto3)"
 optional = false
 python-versions = ">=3.10"
 groups = ["main", "dev"]
 files = [
-    {file = "boto3-1.45.2-py3-none-any.whl", hash = "sha256:d657bb4ad994863fe4887b0be689d1c68f269d8c5794a5c18dca8994eca1b350"},
-    {file = "boto3-1.45.2.tar.gz", hash = "sha256:a9d1eca32d65f654be98d89f4713c402ae663dd0687b229e4ac98b0de9ce1106"},
+    {file = "boto3-1.45.3-py3-none-any.whl", hash = "sha256:814c585630223140830d721bfcf989db9fa508392c72bf13238f9bf370131d26"},
+    {file = "boto3-1.45.3.tar.gz", hash = "sha256:44ce64993ebd67427820b4aa902a80e4f7edd46ea53e4748d1847f606eeb9163"},
 ]
 
 [package.dependencies]
-botocore = ">=1.45.2,<1.46.0"
+botocore = ">=1.45.3,<1.46.0"
 jmespath = ">=0.7.1,<2.0.0"
 s3transfer = ">=0.19.0,<0.20.0"
 
@@ -1335,4 +1335,4 @@ test = ["pytest", "pytest-cov"]
 [metadata]
 lock-version = "2.1"
 python-versions = "3.14.6"
-content-hash = "d7ebf23eecb11638f8449d70d837c7a1e4f644ed7c97d70ac40cbb7b30a389b3"
+content-hash = "f2b5148a31c6acf1daa8e93c3ce30449d9e7914d89a74bd4f5dae55a681d41f4"
